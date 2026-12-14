@@ -1,0 +1,6 @@
+{
+  "name": "CU Certify Studio",
+  "description": "ระบบสร้างประกาศนียบัตรออนไลน์ ส่งอีเมลอัตโนมัติ จัดเก็บฐานข้อมูลผู้เข้าร่วม แดชบอร์ดผู้ดูแลระบบ และตรวจสอบความถูกต้องผ่าน QR Code",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
